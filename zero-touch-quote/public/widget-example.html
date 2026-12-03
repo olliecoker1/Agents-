@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Widget example - Smith &amp; Sons Plumbing</title>
+    <style>
+      body { font-family: Georgia, serif; max-width: 720px; margin: 40px auto; padding: 0 20px; }
+    </style>
+  </head>
+  <body>
+    <h1>Smith &amp; Sons Plumbing</h1>
+    <p>Gas Safe registered heating engineers covering Greater Manchester.</p>
+
+    <!-- 1) Inline form: put this where the form should appear. -->
+    <div id="ztq-quote-form"></div>
+    <script
+      src="/widget.js"
+      data-business-id="00000000-0000-4000-8000-000000000000"
+      data-target="#ztq-quote-form"
+      data-accent="#0e7490"
+      async
+    ></script>
+
+    <!--
+      2) Or a floating "Get a free quote" button on every page: drop data-target.
+      <script src="https://YOUR-APP.vercel.app/widget.js"
+              data-business-id="YOUR-BUSINESS-UUID" async></script>
+    -->
+  </body>
+</html>
