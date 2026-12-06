@@ -70,7 +70,7 @@ curl http://localhost:3000/api/cron/follow-ups
 
 ### 1. Supabase
 - [ ] Create a project (**Region: London, eu-west-2**, to keep UK personal data in the UK).
-- [ ] Run the migration: `npx supabase link --project-ref <ref> && npx supabase db push`, or paste `001_init.sql` into the SQL Editor.
+- [ ] Run the migrations: `npx supabase link --project-ref <ref> && npx supabase db push`, or paste `001_init.sql` then `002_grants.sql` into the SQL Editor.
 - [ ] **Project Settings → API:** copy the URL, anon/publishable key and service-role key into the env vars.
 - [ ] **Authentication → URL Configuration:** set Site URL to your app URL and add `https://YOUR-APP/auth/callback` to Redirect URLs.
 - [ ] Onboard each tradesperson: they sign in once at `/login`, so their `auth.users` row exists. Then run:
