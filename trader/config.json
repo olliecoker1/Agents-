@@ -1,11 +1,11 @@
 {
-  "budget": 5000,
+  "budget": 100,
   "cash_buffer_pct": 10,
-  "max_position_pct": 75,
-  "max_order_usd": 4000,
-  "min_order_usd": 5,
-  "max_loss_per_trade_usd": 50,
-  "max_daily_loss_usd": 150,
+  "max_position_pct": 90,
+  "max_order_usd": 90,
+  "min_order_usd": 1,
+  "max_loss_per_trade_usd": 2,
+  "max_daily_loss_usd": 5,
   "max_trades_per_day": 3,
   "max_orders_per_day": 10,
   "min_reward_risk": 1.0,
@@ -20,6 +20,6 @@
   "allow_options": false,
   "allow_margin": false,
   "allow_short": false,
-  "pdt_guard": false,
+  "pdt_guard": true,
   "sec_user_agent": "Your Name you@example.com"
 }
