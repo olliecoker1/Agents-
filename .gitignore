@@ -1,2 +1,5 @@
 __pycache__/
 data/latest.json
+trader/state/
+trader/*.json
+!trader/config.json
