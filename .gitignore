@@ -3,3 +3,5 @@ data/latest.json
 trader/state/
 trader/*.json
 !trader/config.json
+trader/cand/
+trader/universe.txt
