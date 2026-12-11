@@ -4,3 +4,4 @@ Starting equity: $100.00 (paper, 1x, no margin)
 
 | date | trades | wins | losses | P&L $ | equity | rule breaks |
 | --- | --- | --- | --- | --- | --- | --- |
+| Fri 11 Dec | 1 | 1 | 0 | +1.35 | 101.35 | 0 |
