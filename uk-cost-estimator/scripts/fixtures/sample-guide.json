@@ -1,0 +1,58 @@
+{
+  "title": "Loft Conversion Cost UK (2026 Prices)",
+  "meta_description": "How much does a loft conversion cost in the UK? Use our calculator for itemised dormer and Velux loft conversion prices by region, including VAT.",
+  "intro": "A typical UK loft conversion costs between £1,500 and £2,600 per square metre of new floor area before VAT. A simple roof-light conversion of around 30m² usually lands between £50,000 and £75,000 including VAT, while dormers, hip-to-gable work and en-suites push costs higher.",
+  "unit_type": "per sqm",
+  "base_cost_min": 1500,
+  "base_cost_max": 2600,
+  "breakdown": {
+    "items": [
+      { "component": "materials", "label": "Structural steel and timber", "description": "Steel beams, floor joists, studwork and roof timbers to form the new room.", "share_percent": 22 },
+      { "component": "materials", "label": "Insulation, plasterboard and finishes", "description": "Roof and wall insulation to Building Regulations, plasterboard, skim and decoration.", "share_percent": 14 },
+      { "component": "labour", "label": "Builders and carpenters", "description": "Structural work, carpentry, staircase installation and general building labour.", "share_percent": 38 },
+      { "component": "labour", "label": "Electrician and plumber", "description": "New circuits, lighting, sockets, and heating or plumbing extensions.", "share_percent": 8 },
+      { "component": "waste_disposal", "label": "Skip hire and waste removal", "description": "Skips, waste carriers and removal of old roof materials and debris.", "share_percent": 4 },
+      { "component": "other", "label": "Scaffolding, design and Building Control", "description": "Scaffolding hire, structural calculations, drawings and Building Control fees.", "share_percent": 14 }
+    ],
+    "tier_multipliers": { "budget": 0.85, "standard": 1, "premium": 1.45 },
+    "quantity": { "label": "New floor area (m²)", "min": 15, "max": 60, "default": 30, "step": 1 },
+    "minimum_charge_gbp": 25000,
+    "vat_rate_percent": 20,
+    "typical_duration": "6-10 weeks"
+  },
+  "regional_multipliers": [
+    { "region": "London", "multiplier": 1.3 },
+    { "region": "South East", "multiplier": 1.15 },
+    { "region": "East of England", "multiplier": 1.08 },
+    { "region": "South West", "multiplier": 1.02 },
+    { "region": "West Midlands", "multiplier": 0.95 },
+    { "region": "East Midlands", "multiplier": 0.94 },
+    { "region": "Yorkshire and the Humber", "multiplier": 0.92 },
+    { "region": "North West", "multiplier": 0.93 },
+    { "region": "North East", "multiplier": 0.87 },
+    { "region": "Wales", "multiplier": 0.88 },
+    { "region": "Scotland", "multiplier": 0.95 },
+    { "region": "Northern Ireland", "multiplier": 0.85 }
+  ],
+  "checklist": {
+    "price_factors": [
+      { "factor": "Type of conversion", "detail": "A roof-light conversion needs the least structural work; dormer, hip-to-gable and mansard conversions add significant steel, roofing and labour costs." },
+      { "factor": "Head height", "detail": "You need roughly 2.2m of head height at the ridge. Lowering ceilings below or raising the roof adds major cost." },
+      { "factor": "Staircase position", "detail": "Finding room for a compliant staircase can mean reconfiguring a bedroom or landing on the floor below." },
+      { "factor": "Planning and party wall", "detail": "Most conversions are permitted development, but semi-detached and terraced homes often need party wall agreements, which add surveyor fees." },
+      { "factor": "En-suite bathroom", "detail": "Adding a shower room means extra plumbing, drainage, waterproofing and tiling." }
+    ],
+    "questions_to_ask": [
+      "Will you handle Building Control sign-off and the completion certificate?",
+      "Are structural calculations and drawings included in your price?",
+      "How will you meet fire-escape requirements for the new floor?",
+      "Is scaffolding included, and for how long?",
+      "Can I speak to previous loft conversion customers or see finished work?"
+    ]
+  },
+  "faqs": [
+    { "question": "Do I need planning permission for a loft conversion?", "answer": "Many loft conversions fall under permitted development rights, so planning permission is not needed, but you always need Building Regulations approval. Flats, listed buildings and homes in conservation areas usually need planning permission." },
+    { "question": "Does a loft conversion add value?", "answer": "A well-designed loft conversion with an extra bedroom and bathroom typically adds more value than it costs in most UK areas, especially where house prices per square metre are high." },
+    { "question": "How long does a loft conversion take?", "answer": "Most loft conversions take six to ten weeks on site, with most of the noisy structural work happening in the first few weeks while the household can usually stay at home." }
+  ]
+}
