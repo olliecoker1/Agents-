@@ -2,6 +2,16 @@
 
 Read before every trading day. Newest first.
 
+## Mon 14 Dec 2026
+
+3. **Breakouts only in green stocks.** From [BSP-1](2026-12-14-BSP-1.md): BSP broke
+   its range while red on the day, re-broke and was stopped in 2 minutes (-1.08 R);
+   VKTX, green on the day, worked. Rule change for entries: skip an opening-range
+   breakout unless the price is above the previous close (`alerts.py quote` shows it).
+4. **Closer targets only if they raise average R.** From the [Mon morning note](2026-12-14-morning.md):
+   on VKTX the closer target raised the hit rate but not average R, and its history
+   favoured 2R. Refines lesson 1.
+
 ## Fri 11 Dec 2026
 
 1. **Bank realistic targets.** From [SAIL-1](2026-12-11-SAIL-1.md): 2R was hit in
