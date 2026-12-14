@@ -2,6 +2,16 @@
 
 Read before every trading day. Newest first.
 
+## Mon 14 Dec 2026, close
+
+5. **Protect gains at 11:37.** From [VKTX-1](2026-12-14-VKTX-1.md) and
+   [SAIL-1](2026-12-11-SAIL-1.md): both peaked in late morning and faded into the
+   close. Rule change for the 11:37 run: if an open trade is up at least 0.5 R,
+   raise its stop-loss leg to lock half the open gain (PATCH the stop leg's
+   stop_price). Closing outright at 11:37 scored better on these two trades
+   (+$3.64 vs +$1.82) but caps the upside the 10% aim needs; with two trades the
+   evidence is thin. Revisit on Wed with more trades.
+
 ## Mon 14 Dec 2026
 
 3. **Breakouts only in green stocks.** From [BSP-1](2026-12-14-BSP-1.md): BSP broke
