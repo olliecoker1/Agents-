@@ -8,7 +8,7 @@ Read before every trading day. Newest first.
    2.1% of replays and the trade gave back half its gain. Rule change for the exit
    step: when the Time Machine shows "neither" above 75%, set the target to the
    higher of 1R and the replays' 90th-percentile price at the close
-   (`exit.py plan --target PRICE`), then rerun the Time Machine.
+   (`exit.py plan --target price:PRICE`), then rerun the Time Machine.
 2. **Midday runs: watch, don't rescan.** From [midday-1](2026-12-11-midday-1.md) and
    [midday-2](2026-12-11-midday-2.md): the full opening-range rescan at 11:37 and
    13:37 found only stale or weak signals (1 candidate, skipped). Rule change:
