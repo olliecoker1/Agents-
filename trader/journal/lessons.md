@@ -2,6 +2,18 @@
 
 Read before every trading day. Newest first.
 
+## Tue 15 Dec 2026
+
+6. **No exceptions to the Time Machine.** From [RLAY-1](2026-12-15-RLAY-1.md): the
+   sim's median close (22.94) matched the actual close (22.92) on a +16% news day.
+   Rule change: take a trade only when the simulated average R is above 0 AND the
+   history average R is above 0. Skip stocks already up more than 10% at the open.
+7. **Week so far: the edge is thin.** Four trades, +$0.33 in total, every one of
+   them ended near its entry and no target was hit. Opening-range breakouts on
+   liquid names with 2R targets mostly go nowhere by the close. Rule change for
+   Wed: rank candidates by simulated average R and take only the top one or two;
+   a day with no positive candidate is a day with no trade.
+
 ## Mon 14 Dec 2026, close
 
 5. **Protect gains at 11:37.** From [VKTX-1](2026-12-14-VKTX-1.md) and
