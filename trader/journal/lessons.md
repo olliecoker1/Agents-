@@ -2,6 +2,15 @@
 
 Read before every trading day. Newest first.
 
+## Wed 16 Dec 2026
+
+8. **Shadow-track the skips.** From the [Wed review](2026-12-16-review.md): skipping
+   everything cost nothing (all eight candidates together: about -$0.24), and the
+   re-break condition kept SMMT, the worst, from filling. Rule change: every close
+   run checks the skipped candidates against their entries, so the filters are
+   judged by results, not by hope. Lesson 6's "skip stocks up 10%+" had one
+   counter-example (FLNC, +13% at the open, +17.5% at the close): keep it, watch it.
+
 ## Tue 15 Dec 2026
 
 6. **No exceptions to the Time Machine.** From [RLAY-1](2026-12-15-RLAY-1.md): the
