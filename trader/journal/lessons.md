@@ -2,6 +2,21 @@
 
 Read before every trading day. Newest first.
 
+## Thu 17 Dec 2026
+
+9. **Enter on the pullback, not the chase.** From [NTSK-1](2026-12-17-NTSK-1.md): a
+   limit at the breakout price filled 68 cents better than the market and kept
+   reward:risk at 2. Rule change: when the price is already above the plan's
+   entry, use a limit bracket at the plan's entry; if it never fills, there is no trade.
+10. **Flatten: wait for the cancels.** At 15:51 both market sells were refused
+    (403) because the bracket legs were still being cancelled; a retry 20 seconds
+    later worked. Rule change for the close run: after cancelling the legs, poll
+    until no open orders remain for the symbol, then sell; retry once on a 403.
+11. **The number-two pick needs a clearer edge.** From [MDLN-1](2026-12-17-MDLN-1.md)
+    and the [Thu review](2026-12-17-review.md): picks 2-4 had sims under +0.06 R and
+    went -0.18, -0.99 and -0.81. Rule change: a second trade needs simulated
+    average R of at least +0.05 AND history of at least +0.05.
+
 ## Wed 16 Dec 2026
 
 8. **Shadow-track the skips.** From the [Wed review](2026-12-16-review.md): skipping
