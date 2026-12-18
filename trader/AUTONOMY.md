@@ -1,4 +1,6 @@
-# Autonomous paper trading: 11 to 18 Dec 2026
+# Autonomous paper trading: 11 to 18 Dec 2026 (ENDED Fri 18 Dec close)
+
+This period is over. No orders without a new instruction from the owner.
 
 The account owner chose to have Claude run the PAPER account alone this week,
 with no per-order yes, from scheduled runs, until Fri 18 Dec 2026 close.
