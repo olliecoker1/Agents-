@@ -2,6 +2,14 @@
 
 Read before every trading day. Newest first.
 
+## Fri 18 Dec 2026
+
+12. **Don't over-filter trend days.** From the [Fri review](2026-12-18-review.md): every
+    green breakout I filtered out closed higher (+$1.42 for one share each), and
+    the pullback limit on KDP never filled. Rule change: buy at the market when the
+    price is within 0.5% of the plan's entry; use the pullback limit only when it
+    has run further. Lesson 6 (skip 10%+ gappers) now 3 faded / 2 continued: keep.
+
 ## Thu 17 Dec 2026
 
 9. **Enter on the pullback, not the chase.** From [NTSK-1](2026-12-17-NTSK-1.md): a
