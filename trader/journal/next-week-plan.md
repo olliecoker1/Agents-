@@ -13,7 +13,7 @@ Status: PLAN ONLY. Nothing runs until the owner approves it.
 
 | change | why (evidence) |
 | --- | --- |
-| **Exit at 13:37, not 15:51** (`flat_by` 13:40) | SAIL, VKTX and NTSK all peaked by 13:40 and gave back 30-90% by the close. Selling at 13:37 would have turned +$2.03 into +$3.31 on those three |
+| **Exit at 13:37, not 15:51** (`flat_by` 13:40) | SAIL, VKTX and NTSK peaked by 13:40 and faded. Selling at 13:37: those three +$2.78 instead of +$2.03, but RLAY and MDLN were worse then, so all six give +$0.91 vs +$0.81. A small edge, so this is a test, judged by the 15:51 shadow check |
 | **Entries 9:45 to 12:30 only** (`no_entries_after` 12:30) | Leaves time for a trade to work before the 13:37 exit |
 | **Buy at the market when within 0.5% of the plan's entry**; pullback limit only beyond that (lesson 12) | The limit got NTSK cheaper but missed KDP entirely on a +1.5% day |
 | **Second trade needs sim and history of at least +0.03** (was +0.05) | +0.05 kept MNST out on Friday (+$0.41) |
