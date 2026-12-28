@@ -2,6 +2,14 @@
 
 Read before every trading day. Newest first.
 
+## Mon 28 Dec 2026
+
+13. **Only the number-one pick in a thin market.** From [CHWY-1](2026-12-28-CHWY-1.md):
+    second picks are 0 for 2 since the ranking started (MDLN -0.30 R, CHWY -1.03 R);
+    first picks are 2 for 2 (NTSK +0.25 R, CMCSA +0.13 R). Rule change for the rest
+    of this holiday week: take only the top-ranked candidate. Small sample; revisit
+    in the week 2 report.
+
 ## Fri 18 Dec 2026
 
 12. **Don't over-filter trend days.** From the [Fri review](2026-12-18-review.md): every
