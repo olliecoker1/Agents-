@@ -2,6 +2,14 @@
 
 Read before every trading day. Newest first.
 
+## Tue 29 Dec 2026
+
+14. **The risk check must be about this order.** From the CMG entry: the sizer refused,
+    and the risk check passed yesterday's leftover order. Rule change: delete
+    trader/orders.json before sizing, and send an order only when trader/orders.json
+    names the same ticker and the risk check prints PASS for it. Re-plan from the
+    price (2R from there) when the price is above the plan's entry.
+
 ## Mon 28 Dec 2026
 
 13. **Only the number-one pick in a thin market.** From [CHWY-1](2026-12-28-CHWY-1.md):
