@@ -7,8 +7,10 @@ Read before every trading day. Newest first.
 14. **The risk check must be about this order.** From the CMG entry: the sizer refused,
     and the risk check passed yesterday's leftover order. Rule change: delete
     trader/orders.json before sizing, and send an order only when trader/orders.json
-    names the same ticker and the risk check prints PASS for it. Re-plan from the
-    price (2R from there) when the price is above the plan's entry.
+    names the same ticker and the risk check prints PASS for it. If the price is
+    above the plan's entry by enough that the 2R target must move, **skip it** unless
+    the re-planned trade is re-simulated and still passes (updated after [CMG-1](2026-12-29-CMG-1.md):
+    the untested re-plan lost -1.00 R).
 
 ## Mon 28 Dec 2026
 
