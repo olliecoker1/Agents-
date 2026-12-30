@@ -2,6 +2,14 @@
 
 Read before every trading day. Newest first.
 
+## Wed 30 Dec 2026
+
+15. **Send the size the risk check passed.** From [BB-1](2026-12-30-BB-1.md): the sizer
+    approved 3 shares (max loss $1.89), but my order template sent 1, so a +0.67 R
+    trade made +$0.42 instead of +$1.26. Rule change: take qty from trader/orders.json.
+    The $10 max loss, 45% position cap and cash buffer still bound it. On a $100
+    account, R per trade is what moves the total, and 1-share trades cap it at cents.
+
 ## Tue 29 Dec 2026
 
 14. **The risk check must be about this order.** From the CMG entry: the sizer refused,
