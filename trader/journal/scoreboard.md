@@ -18,3 +18,4 @@ Starting equity: $100.00 (paper, 1x, no margin)
 | Mon 28 Dec | 2 | 1 | 1 | -0.37 | 100.36 | 0 |
 | Tue 29 Dec | 1 | 0 | 1 | -0.38 | 99.96 | 1 (stale risk PASS, fixed in 2 min) |
 | Wed 30 Dec | 1 | 1 | 0 | +0.40 | 100.36 | 0 |
+| Thu 31 Dec | 1 | 0 | 1 | -0.22 | 100.14 | 0 |
