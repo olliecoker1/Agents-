@@ -1,4 +1,7 @@
-# Autonomous paper trading: Mon 28 to Thu 31 Dec 2026
+# Autonomous paper trading: Mon 28 to Thu 31 Dec 2026 (ENDED Thu 31 Dec close)
+
+**This period is over. No orders without a new instruction from the owner.**
+Report: trader/journal/week2-report.md
 
 The account owner approved a second autonomous week on Fri 25 Dec 2026 (after
 the 11-18 Dec period, which ended as agreed). Claude runs the PAPER account
